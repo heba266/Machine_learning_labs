@@ -1,0 +1,49 @@
+# Ignore Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Ignore Conda environments (if installed locally in the folder)
+.conda/
+conda-env/
+
+# Ignore Python cache and data checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore large dataset formats (optional but recommended)
+*.data
+*.csv
+*.pkl
+*.h5
+
+# Ignore the lab2 python environment
+lab2/nn_env/
+
+# Ignore any standard python environments globally
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+# Ignore the environment causing the issue
+lab2/nn_env/
+nn_env/
+
+# Ignore general python environments and large caches
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore heavy ML datasets or files
+*.csv
+*.zip
+*.tar.gz
+*.pkl
+*.h5
+*.npy
